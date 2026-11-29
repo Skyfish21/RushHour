@@ -1,0 +1,5 @@
+6 12
+
+A 2 0 2 H true
+B 0 4 3 V false
+C 4 8 2 H true
