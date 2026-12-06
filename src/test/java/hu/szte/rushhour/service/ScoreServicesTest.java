@@ -18,4 +18,15 @@ public class ScoreServicesTest {
                 service::showHighScores
         );
     }
+    @Test
+    void shouldCallAddWin() {
+
+        ScoreService scoreService =
+                Mockito.mock(ScoreService.class);
+
+        scoreService.addWin("Patrik");
+
+        Mockito.verify(scoreService)
+                .addWin("Patrik");
+    }
 }

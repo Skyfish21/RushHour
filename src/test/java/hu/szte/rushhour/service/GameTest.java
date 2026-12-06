@@ -16,10 +16,11 @@ public class GameTest {
         Game game =
                 new Game(board);
 
-        assertDoesNotThrow(
-                () -> game.handleCommand(
-                        "Z RIGHT 1"
-                )
+        game.handleCommand("A RIGHT 1");
+
+        assertEquals(
+                1,
+                vehicle.getColumn()
         );
     }
     @Test
